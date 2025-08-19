@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dr. Haidy Mohammed Zakaria Taha – ATS Resume</title>
+<meta name="description" content="ATS-friendly resume website for Dr. Haidy Mohammed Zakaria Taha, Head of Clinical Research Department." />
+<style>
+  :root{
+    --bg:#0f172a;          /* slate-900 */
+    --panel:#111827;       /* gray-900 */
+    --ink:#e5e7eb;         /* gray-200 */
+    --muted:#cbd5e1;       /* slate-300 */
+    --brand:#f59e0b;       /* amber-500 */
+    --brand-2:#22c55e;     /* green-500 */
+    --chip:#1f2937;        /* gray-800 */
+    --line:#1f2937;
+    --card:#0b1224;
+    --shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1020 0%, #0f172a 100%);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:auto;padding:28px}
+  header{
+    background: radial-gradient(1200px 600px at 10% -20%, rgba(245,158,11,.25), transparent 60%),
+                radial-gradient(800px 500px at 110% 10%, rgba(34,197,94,.18), transparent 60%),
+                var(--panel);
+    border:1px solid #1f2937;
+    border-radius:22px;
+    padding:28px;
+    display:grid;
+    grid-template-columns: 120px 1fr;
+    gap:22px;
+    box-shadow: var(--shadow);
+  }
+  .avatar{
+    width:120px;height:120px;border-radius:20px;background:linear-gradient(135deg,#1f2937,#0b1020);
+    border:2px solid #1f2937;display:flex;align-items:center;justify-content:center;
+    font-weight:800;color:#94a3b8;letter-spacing:.06em
+  }
+  h1{margin:.1rem 0;font-size:1.9rem;line-height:1.2}
+  .role{color:var(--muted);font-weight:600;margin-top:.15rem}
+  .contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+  .chip{
+    background:var(--chip);border:1px solid #263244;color:var(--ink);
+    padding:6px 10px;border-radius:999px;font-size:.93rem
+  }
+  .chip strong{color:var(--brand)}
+  main{margin-top:26px;display:grid;grid-template-columns: 1fr;gap:22px}
+  section{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow: var(--shadow)
+  }
+  section h2{
+    margin:0 0 10px;font-size:1.2rem;letter-spacing:.03em;text-transform:uppercase;
+    color:#fde68a
+  }
+  .summary{font-size:1.02rem;color:var(--ink)}
+  .grid-2{display:grid;grid-template-columns: 1fr 1fr;gap:16px}
+  .item{background:linear-gradient(180deg,var(--card),#0f172a);border:1px solid #1e293b;border-radius:14px;padding:14px}
+  .item h3{margin:.1rem 0;font-size:1.05rem;color:#f8fafc}
+  .meta{color:var(--muted);font-size:.95rem;margin:.15rem 0 .5rem}
+  ul{margin:.5rem 0 0 1.1rem}
+  li{margin:.3rem 0}
+  .skills, .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .badge{
+    background:linear-gradient(180deg,#1f2937,#0b1020);
+    border:1px solid #2b3547;border-radius:10px;padding:6px 10px;font-size:.93rem;color:#e2e8f0
+  }
+  .note{color:#a3b1c6}
+  footer{margin:18px auto 12px;text-align:center;color:#9aa7bb;font-size:.92rem}
+  @media (min-width: 980px){
+    main{grid-template-columns: 1.1fr .9fr}
+  }
+  @media print{
+    header,section{box-shadow:none}
+    a{text-decoration:none}
+    body{background:white;color:black}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header aria-label="Profile Header">
+      <div class="avatar" aria-hidden="true">HZ</div>
+      <div>
+        <h1>Dr. Haidy Mohammed Zakaria Taha</h1>
+        <div class="role">Head of Clinical Research Department · Menoufia Directorate of Health Affairs</div>
+        <div class="contact" aria-label="Contact">
+          <span class="chip"><strong>Email:</strong> <a href="mailto:drhaydi2000@gmail.com">drhaydi2000@gmail.com</a></span>
+          <span class="chip"><strong>Mobile:</strong> <a href="tel:+201005768306">+20 100-5768-306</a></span>
+          <span class="chip"><strong>WhatsApp:</strong> <a href="https://wa.me/201005768306" target="_blank" rel="noopener">Message me on WhatsApp</a></span>
+          <span class="chip"><strong>Home:</strong> <a href="tel:+20482553349">+20 48-2553-349</a></span>
+          <span class="chip"><strong>Address:</strong> Quesna, Menoufia, Egypt</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Left column -->
+      <div class="left">
+        <section id="summary">
+          <h2>Professional Summary</h2>
+          <p class="summary">
+            Clinical Research Leader and Pediatric Hepatology Consultant with 15+ years in clinical practice, academic research, and healthcare governance.
+            Currently serving as <strong>Head of Clinical Research Department</strong> at the Menoufia Directorate of Health Affairs. Deep expertise in clinical
+            trial operations, research ethics, ICH-GCP compliance, biostatistics, and healthcare quality. Proven track record
+            in leading multidisciplinary teams, international collaboration, successful grant acquisition, and peer-reviewed publishing.
+          </p>
+          <div class="chips" style="margin-top:10px">
+            <span class="badge">Clinical Research Management</span>
+            <span class="badge">Clinical Trials</span>
+            <span class="badge">Pediatric Hepatology</span>
+            <span class="badge">Healthcare Governance</span>
+            <span class="badge">GCP &amp; IRB Compliance</span>
+            <span class="badge">Biostatistics (SPSS)</span>
+            <span class="badge">Medical Writing &amp; Publishing</span>
+            <span class="badge">Quality &amp; Risk Management</span>
+            <span class="badge">Project Leadership</span>
+            <span class="badge">Teaching &amp; Training</span>
+          </div>
+        </section>
+
+        <section id="experience">
+          <h2>Professional Experience</h2>
+
+          <div class="item">
+            <h3>Head of Clinical Research Department</h3>
+            <div class="meta">Menoufia Directorate of Health Affairs · Sep 2022 – Present</div>
+            <ul>
+              <li>Lead clinical research strategy, portfolio oversight, and governance across the Directorate.</li>
+              <li>Ensure compliance with ICH-GCP, WHO, and national regulations; standardize SOPs and documentation.</li>
+              <li>Supervise study design, feasibility, monitoring, data integrity, and reporting.</li>
+              <li>Coordinate collaborations with national/international research bodies and ethics committees.</li>
+              <li>Mentor investigators and staff in protocol development, statistics, and research ethics.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Neonatal &amp; Pediatric Emergency Manager</h3>
+            <div class="meta">Menoufia Directorate of Health Affairs · Sep 2024 – Present</div>
+            <ul>
+              <li>Oversight of neonatal/pediatric emergency services and quality/safety implementation.</li>
+              <li>Crisis management and emergency preparedness initiatives across units.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Clinical Research Demonstrator</h3>
+            <div class="meta">Menoufia Directorate of Health Affairs · May 2022 – Sep 2022</div>
+            <ul>
+              <li>Supported research education, protocol assistance, and study coordination tasks.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Pediatric &amp; Neonatology Specialist</h3>
+            <div class="meta">Quesna Central Hospital · Sep 2014 – Jun 2016</div>
+          </div>
+
+          <div class="item">
+            <h3>Pediatric &amp; Neonatology Specialist</h3>
+            <div class="meta">Berkt-Elsba General Hospital · Jun 2016 – May 2022</div>
+          </div>
+
+          <div class="item">
+            <h3>Resident Pediatric Hepatology</h3>
+            <div class="meta">National Liver Institute, Menoufia University · Mar 2009 – Jan 2012</div>
+          </div>
+
+          <div class="item">
+            <h3>Resident Neonatology</h3>
+            <div class="meta">Berkt-Elsba General Hospital · Jan 2012 – Sep 2014</div>
+          </div>
+        </section>
+
+        <section id="research">
+          <h2>Research &amp; Academic Experience</h2>
+          <ul>
+            <li>10+ years of medical research across clinical trials and epidemiological studies.</li>
+            <li>Researcher: National Liver Institute (3 yrs); Academy of Scientific Research &amp; Technology (2.5 yrs); Dr. Yassin Abdel Ghaffar Charity Center (4 yrs).</li>
+            <li>Editorial Board Member: Global Journal of Gastroenterology &amp; Hepatology.</li>
+            <li>Reviewer: ADRRI Journal; Journal of Clinical &amp; Experimental Hepatology; Egyptian Liver Journal.</li>
+            <li>Auditor in WHO-regulated research projects; advanced experience with SPSS and data analysis.</li>
+            <li>Publications: 30+ peer-reviewed articles (full list available upon request).</li>
+          </ul>
+        </section>
+
+        <section id="grants">
+          <h2>Grants &amp; Scholarships</h2>
+          <ul>
+            <li>Ministry of Health &amp; Population – Pediatric Training, Sydney Children’s Hospital, Australia (2023–2024).</li>
+            <li>MARS International Research Company (Italy) – Clinical Research Diploma (2023, ongoing).</li>
+            <li>Scientists for Next Generation (SNG) Grant, ASRT (2009).</li>
+            <li>Harvard Medical School – Postgraduate Medical Education (TOT Certificate Program, 2022).</li>
+            <li>Women Lead Program – National Training Academy, Egypt (2024).</li>
+            <li>IBM – Basics of Artificial Intelligence.</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Right column -->
+      <div class="right">
+        <section id="education">
+          <h2>Education</h2>
+          <div class="item">
+            <h3>Doctorate (PhD) in Pediatric Hepatology</h3>
+            <div class="meta">National Liver Institute, Menoufia University · 2018</div>
+          </div>
+          <div class="item">
+            <h3>Master’s in Pediatric Hepatology</h3>
+            <div class="meta">National Liver Institute, Menoufia University · 2012</div>
+          </div>
+          <div class="item">
+            <h3>Bachelor of Medicine &amp; Surgery (MBBCh)</h3>
+            <div class="meta">Menoufia University · 2007</div>
+          </div>
+          <div class="item">
+            <h3>Master of Quality Management (MQM)</h3>
+            <div class="meta">Arab Academy for Science &amp; Technology · 2025</div>
+          </div>
+          <div class="item">
+            <h3>Master of Business Administration (MBA)</h3>
+            <div class="meta">Arab Academy for Science &amp; Technology · 2025</div>
+          </div>
+          <div class="item">
+            <h3>Diploma – Healthcare Governance &amp; Institutional Excellence</h3>
+            <div class="meta">ESQUA · 2025</div>
+          </div>
+          <div class="item">
+            <h3>Diploma – Artificial Intelligence</h3>
+            <div class="meta">ESQUA · Ongoing</div>
+          </div>
+        </section>
+
+        <section id="training">
+          <h2>Training &amp; Certifications</h2>
+          <ul>
+            <li>Good Clinical Practice (GCP) – NIDA Clinical Trials Network.</li>
+            <li>Lead Auditor – Occupational Health &amp; Safety ISO 45001 (IRCA).</li>
+            <li>Clinical Governance &amp; Risk Management.</li>
+            <li>Biostatistics &amp; Data Analysis (SPSS, Advanced Statistics).</li>
+            <li>Research Ethics; SOP Writing.</li>
+            <li>Academic Writing &amp; International Publishing – Nature Research Academies (EKB).</li>
+            <li>Basic &amp; Advanced Life Support (BLS, ALS).</li>
+            <li>Project Management (MS Project, Fundamentals).</li>
+            <li>ICDL &amp; TOEFL Certified.</li>
+          </ul>
+        </section>
+
+        <section id="skills">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="badge">Trial Design &amp; Operations</span>
+            <span class="badge">Regulatory &amp; IRB</span>
+            <span class="badge">GCP / ICH / WHO</span>
+            <span class="badge">Biostatistics &amp; SPSS</span>
+            <span class="badge">Data Integrity &amp; QA</span>
+            <span class="badge">Medical &amp; Academic Writing</span>
+            <span class="badge">Grant Writing</span>
+            <span class="badge">Healthcare Governance</span>
+            <span class="badge">Leadership &amp; Training</span>
+            <span class="badge">AI in Healthcare (ongoing)</span>
+          </div>
+        </section>
+
+        <section id="languages">
+          <h2>Languages</h2>
+          <ul>
+            <li>Arabic: Native</li>
+            <li>English: Fluent</li>
+          </ul>
+        </section>
+
+        <section id="teaching">
+          <h2>Teaching &amp; Training Activities</h2>
+          <ul>
+            <li>Instructor at the Arab Academy for Science, Technology and Maritime Transport.</li>
+            <li>Certified Pediatric Trainer – Egyptian Fellowship Program (since Dec 6, 2021).</li>
+            <li>Clinical Research Trainer – Menoufia Directorate of Health Affairs &amp; Sendion Training Center (since Dec 1, 2021).</li>
+          </ul>
+        </section>
+
+        <section id="publications">
+          <h2>Publications</h2>
+          <p class="note">30+ peer-reviewed publications in international journals (full list available upon request).</p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      © <span id="y"></span> Dr. Haidy Mohammed Zakaria Taha · This page is ATS-friendly (semantic HTML, minimal styling interference).
+    </footer>
+  </div>
+
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
